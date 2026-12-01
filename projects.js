@@ -60,6 +60,22 @@ const projects = [
     "category": "Commercial"
   },
   {
+    "i": 51,
+    "label": "Al-Waseet / ITL Iraq Expo",
+    "note": "Event film · Editing & color grading",
+    "group": 0,
+    "url": "https://www.youtube.com/watch?v=VURdxFPT3I8",
+    "youtube": "VURdxFPT3I8",
+    "featured": true,
+    "hero": false,
+    "duration": 5.822,
+    "width": 3840,
+    "height": 2160,
+    "client": "Al-Waseet",
+    "category": "Al-Waseet",
+    "cover": "/assets/covers/itl-expo.webp"
+  },
+  {
     "i": 4,
     "label": "Avon Clinics / Film 04",
     "note": "Medical content · Editing & color grading",
