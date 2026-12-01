@@ -54,3 +54,19 @@ body:has(.hero) .topbar{max-width:1300px;top:0;height:54px}
 dialog#player.portrait-film{width:min(520px,94vw)}
 dialog#player.portrait-film #drive-player{height:min(78dvh,900px)}
 @media(max-width:700px){dialog#player.portrait-film #drive-player{height:min(72dvh,760px)}}
+
+/* Consistent portrait cards, including projects whose original film is wide. */
+.project-card .project-image,.project-grid .project-card .project-image,.featured-grid .project-card:first-child .project-image,.collection-grid .project-card .project-image,.tvc-grid .project-card .project-image{aspect-ratio:9/16}
+.project-grid .landscape-card,.collection-grid .landscape-card,.tvc-grid .landscape-card,.tvc-grid .branded-cover,.tvc-grid .type-cover{grid-column:auto;grid-row:auto}
+.project-card.wide-source .project-image{background:#171717}
+.project-card.wide-source .project-image::before{content:"";position:absolute;inset:-22px;background-image:var(--poster-image);background-size:cover;background-position:center;filter:blur(22px) brightness(.55);transform:scale(1.08)}
+.project-card.wide-source .project-image img,.project-card.wide-source.asal-cover .project-image img,.project-card.wide-source.tvc-cover .project-image img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;filter:none}
+.project-card.wide-source .project-image::after{z-index:1}
+.project-card.wide-source .cover-tag,.project-card.wide-source .cover-title{z-index:2}
+.waseet-motion-section{margin:80px 0 30px;padding-top:52px;border-top:1px solid #dedbd5}
+.waseet-motion-heading{margin-bottom:32px}.waseet-motion-heading h2{font-size:clamp(32px,5vw,64px);letter-spacing:-.05em;margin:12px 0}.waseet-motion-heading p{color:#666}
+[hidden]{display:none!important}
+/* The player follows each film's recorded width and height. */
+dialog#player,dialog#player.portrait-film{width:var(--film-width,min(1100px,94vw));max-width:94vw;max-height:95dvh}
+dialog#player #drive-player,dialog#player.portrait-film #drive-player{width:100%;height:auto;aspect-ratio:var(--film-ratio,16/9);max-height:72dvh}
+@media(max-width:700px){.waseet-motion-section{margin-top:56px;padding-top:36px}.waseet-motion-heading{margin-bottom:24px}dialog#player #drive-player,dialog#player.portrait-film #drive-player{height:auto;max-height:68dvh}}
