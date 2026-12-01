@@ -64,16 +64,16 @@ const projects = [
     "label": "Al-Waseet / ITL Iraq Expo",
     "note": "Event film · Editing & color grading",
     "group": 0,
-    "url": "https://www.youtube.com/watch?v=VURdxFPT3I8",
-    "youtube": "VURdxFPT3I8",
+    "url": "https://www.youtube.com/watch?v=TrYncRb0krE",
+    "youtube": "TrYncRb0krE",
     "featured": true,
     "hero": false,
-    "duration": 5.822,
+    "duration": 43.327,
     "width": 3840,
     "height": 2160,
     "client": "Al-Waseet",
     "category": "Al-Waseet",
-    "cover": "/assets/covers/itl-expo.webp"
+    "cover": "/assets/covers/itl-expo-full.webp"
   },
   {
     "i": 4,
