@@ -476,7 +476,8 @@ const projects = [
     "height": 1080,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "cover": "/assets/covers/32.svg"
   },
   {
     "i": 33,
@@ -491,7 +492,8 @@ const projects = [
     "height": 3840,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "cover": "/assets/covers/33.svg"
   },
   {
     "i": 34,
@@ -506,7 +508,8 @@ const projects = [
     "height": 2160,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "cover": "/assets/covers/34.svg"
   },
   {
     "i": 35,
@@ -522,7 +525,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/35.svg"
   },
   {
     "i": 36,
@@ -537,7 +540,8 @@ const projects = [
     "height": 3840,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "cover": "/assets/covers/36.svg"
   },
   {
     "i": 37,
@@ -552,7 +556,8 @@ const projects = [
     "height": 3840,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "cover": "/assets/covers/37.svg"
   },
   {
     "i": 38,
@@ -568,7 +573,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/38.svg"
   },
   {
     "i": 39,
@@ -584,7 +589,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/39.svg"
   },
   {
     "i": 40,
@@ -600,7 +605,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/40.svg"
   },
   {
     "i": 41,
@@ -616,7 +621,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/41.svg"
   },
   {
     "i": 42,
@@ -632,7 +637,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/42.svg"
   },
   {
     "i": 44,
@@ -648,7 +653,7 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "posterKind": "type"
+    "cover": "/assets/covers/44.svg"
   },
   {
     "i": 45,
@@ -700,7 +705,7 @@ const projects = [
     "label": "Al-Waseet / ITL Iraq Expo 2026 — Tayba",
     "youtube": "8bJq4hgtpiI",
     "duration": 51.04,
-    "cover": "/assets/48.svg",
+    "cover": "/assets/covers/48.svg",
     "note": "Commercial film · Editing & color grading",
     "group": 1,
     "client": "Al-Waseet",
@@ -715,7 +720,7 @@ const projects = [
     "label": "Al-Waseet / ITL Iraq Expo 2026 — Ali Al-Khaldi",
     "youtube": "J9RF83WgaZk",
     "duration": 39.75,
-    "cover": "/assets/49.svg",
+    "cover": "/assets/covers/49.svg",
     "note": "Commercial film · Editing & color grading",
     "group": 1,
     "client": "Al-Waseet",
@@ -730,7 +735,7 @@ const projects = [
     "label": "Al-Waseet / White Friday",
     "youtube": "430JEdf12-E",
     "duration": 47.64,
-    "cover": "/assets/50.svg",
+    "cover": "/assets/covers/50.svg",
     "note": "Commercial film · Editing & color grading",
     "group": 1,
     "client": "Al-Waseet",
