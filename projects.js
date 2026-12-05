@@ -327,7 +327,8 @@ const projects = [
     "width": 2160,
     "height": 3840,
     "client": "Avon Clinics — Baghdad",
-    "category": "Avon Clinics"
+    "category": "Avon Clinics",
+    "youtube": "uljolGjaeF4"
   },
   {
     "i": 21,
@@ -401,7 +402,8 @@ const projects = [
     "width": 2160,
     "height": 3840,
     "client": "Al-Waseet",
-    "category": "Al-Waseet"
+    "category": "Al-Waseet",
+    "youtube": "eQVeOZPqjDs"
   },
   {
     "i": 26,
@@ -430,7 +432,8 @@ const projects = [
     "width": 2160,
     "height": 3840,
     "client": "Al-Waseet",
-    "category": "Al-Waseet"
+    "category": "Al-Waseet",
+    "youtube": "TGYXrFOe598"
   },
   {
     "i": 28,
