@@ -447,7 +447,8 @@ const projects = [
     "width": 2160,
     "height": 3840,
     "client": "Al-Waseet",
-    "category": "Al-Waseet"
+    "category": "Al-Waseet",
+    "youtube": "L6arqjO3Oxs"
   },
   {
     "i": 29,
@@ -461,7 +462,8 @@ const projects = [
     "width": 2160,
     "height": 3840,
     "client": "Al-Waseet",
-    "category": "Al-Waseet"
+    "category": "Al-Waseet",
+    "youtube": "GfxAPayl8mM"
   },
   {
     "i": 30,
@@ -476,7 +478,8 @@ const projects = [
     "height": 2160,
     "duration": null,
     "featured": true,
-    "hero": true
+    "hero": true,
+    "youtube": "DcKY07uBBno"
   },
   {
     "i": 32,
