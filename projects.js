@@ -495,7 +495,8 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "cover": "/assets/covers/32.svg"
+    "cover": "/assets/covers/32.svg",
+    "youtube": "_FN2-ueZRlc"
   },
   {
     "i": 33,
@@ -511,7 +512,8 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "cover": "/assets/covers/33.svg"
+    "cover": "/assets/covers/33.svg",
+    "youtube": "8bTAIdM5UPM"
   },
   {
     "i": 34,
@@ -527,7 +529,8 @@ const projects = [
     "duration": null,
     "featured": false,
     "hero": false,
-    "cover": "/assets/covers/34.svg"
+    "cover": "/assets/covers/34.svg",
+    "youtube": "cSUp0hIZANQ"
   },
   {
     "i": 35,
