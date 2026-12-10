@@ -73,7 +73,7 @@ const projects = [
     "height": 2160,
     "client": "Al-Waseet",
     "category": "Al-Waseet",
-    "cover": "/assets/covers/itl-expo-robot.webp"
+    "cover": "/assets/covers/itl-expo-robot-titled.webp"
   },
   {
     "i": 4,
