@@ -698,7 +698,8 @@ const projects = [
     "height": 2160,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "youtube": "chaDAta-YcQ"
   },
   {
     "i": 46,
@@ -713,7 +714,8 @@ const projects = [
     "height": 2160,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "youtube": "eN44kgQRoL8"
   },
   {
     "i": 47,
@@ -728,7 +730,8 @@ const projects = [
     "height": 2160,
     "duration": null,
     "featured": false,
-    "hero": false
+    "hero": false,
+    "youtube": "OZTJheJa1tA"
   },
   {
     "i": 48,
